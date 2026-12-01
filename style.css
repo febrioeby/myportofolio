@@ -1,0 +1,194 @@
+/* ================================================================
+   CUSTOM BASE STYLES & THEME VARIABLES
+================================================================ */
+:root {
+    --bg-base: #0B1120;
+    --bg-surface: #111827;
+    --accent: #4F86F7;
+    --accent-hover: #3B74E8;
+}
+
+::selection {
+    background: rgba(79, 134, 247, 0.25);
+    color: #ffffff;
+}
+
+body {
+    background-color: var(--bg-base);
+}
+
+/* ================================================================
+   SCROLL REVEAL ANIMATION
+================================================================ */
+.reveal {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.55s ease, transform 0.55s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.reveal-d1 {
+    transition-delay: 90ms;
+}
+
+.reveal-d2 {
+    transition-delay: 180ms;
+}
+
+.reveal-d3 {
+    transition-delay: 270ms;
+}
+
+/* ================================================================
+   NAVBAR GLASSMORPHISM & ACTIVE UNDERLINE
+================================================================ */
+#navbar.scrolled {
+    background: rgba(11, 17, 32, 0.88);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+}
+
+.nav-link {
+    position: relative;
+    padding-bottom: 2px;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--accent);
+    border-radius: 1px;
+    transition: width 0.25s ease;
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+    width: 100%;
+}
+
+.nav-link.active {
+    color: #ffffff;
+}
+
+/* ================================================================
+   SKILL & PROJECT CARD POLISH
+================================================================ */
+.skill-card {
+    transition: transform 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-2px);
+}
+
+.project-card {
+    transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 16px 32px -12px rgba(0, 0, 0, 0.45);
+}
+
+.project-thumb-wrap {
+    aspect-ratio: 16 / 9;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.project-slider-track {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.35s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.project-slide-item {
+    min-width: 100%;
+    height: 100%;
+}
+
+.project-thumb-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
+}
+
+.card-slider-btn {
+    background: rgba(11, 17, 32, 0.72);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    transition: background-color 0.2s ease, opacity 0.2s ease, color 0.2s ease;
+}
+
+.card-slider-btn:hover {
+    background: rgba(79, 134, 247, 0.9);
+    border-color: rgba(79, 134, 247, 0.9);
+    color: #ffffff;
+}
+
+.card-slider-dots {
+    background: rgba(11, 17, 32, 0.65);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* ================================================================
+   MODAL CAROUSEL
+================================================================ */
+.carousel-img {
+    max-height: 54vh;
+    width: auto;
+    max-width: 100%;
+    object-fit: contain;
+    margin: 0 auto;
+}
+
+/* ================================================================
+   CONTACT FORM
+================================================================ */
+.form-input {
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* ================================================================
+   CUSTOM SCROLLBAR
+================================================================ */
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--bg-base);
+}
+
+::-webkit-scrollbar-thumb {
+    background: #1e293b;
+    border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--accent);
+}
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+textarea:-webkit-autofill {
+    -webkit-text-fill-color: #e2e8f0;
+    -webkit-box-shadow: 0 0 0px 1000px #0B1120 inset;
+    transition: background-color 5000s ease-in-out 0s;
+}
