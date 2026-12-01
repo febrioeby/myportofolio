@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Meta Tags -->
+    <title>Febrio | Web Developer &amp; System Analyst</title>
+    <meta name="description"
+        content="Portofolio profesional Febrio — Lulusan Teknik Informatika yang berfokus pada pengembangan aplikasi web, perancangan arsitektur sistem, serta desain database yang terstruktur dan efisien.">
+    <meta name="keywords"
+        content="Febrio, portfolio, Web Developer, System Analyst, PHP, Laravel, MySQL, ERD, UML, Python, Sistem Informasi">
+    <meta name="author" content="Febrio">
+    <meta property="og:title" content="Febrio | Web Developer &amp; System Analyst">
+    <meta property="og:description"
+        content="Pengembangan aplikasi web, perancangan arsitektur sistem, dan desain database yang terstruktur dan efisien.">
+    <meta property="og:type" content="website">
+
+    <!-- Dependencies -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Tailwind Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        base: '#0B1120',
+                        surface: '#111827',
+                        surfaceLight: '#182135',
+                        accent: '#4F86F7',
+                        accentHover: '#3B74E8',
+                    },
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-base text-slate-300 font-sans antialiased overflow-x-hidden">
+    <!-- ================================================================
+         NAVBAR
+    ================================================================ -->
+    <nav id="navbar" class="fixed top-0 left-0 right-0 z-40 transition-all duration-300 py-5">
+        <div class="max-w-6xl mx-auto flex justify-between items-center px-6 lg:px-8">
+            <!-- Logo -->
+            <a href="#beranda" class="flex items-center gap-2 group flex-shrink-0">
+                <span class="text-xl font-bold tracking-tight text-white">Febrio<span
+                        class="text-accent">.</span></span>
+            </a>
+
+            <!-- Desktop Navigation -->
+            <ul class="hidden md:flex items-center gap-8 text-sm font-medium">
+                <li><a href="#beranda" class="nav-link text-slate-400 hover:text-white transition-colors">Beranda</a>
+                </li>
+                <li><a href="#tentang" class="nav-link text-slate-400 hover:text-white transition-colors">Profil</a>
+                </li>
+                <li><a href="#portofolio" class="nav-link text-slate-400 hover:text-white transition-colors">Proyek</a>
+                </li>
+                <li><a href="#kontak" class="nav-link text-slate-400 hover:text-white transition-colors">Kontak</a>
+                </li>
+            </ul>
+
+            <!-- Mobile Hamburger -->
+            <button id="hamburger" class="md:hidden p-2 rounded-lg flex flex-col gap-1.5" aria-label="Toggle menu"
+                aria-expanded="false">
+                <span id="hb1" class="block w-5 h-0.5 bg-slate-300 transition-all duration-300 origin-center"></span>
+                <span id="hb2" class="block w-5 h-0.5 bg-slate-300 transition-all duration-300"></span>
+                <span id="hb3" class="block w-5 h-0.5 bg-slate-300 transition-all duration-300 origin-center"></span>
+            </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="md:hidden hidden px-6 pt-3 pb-4 absolute w-full top-full left-0 z-30">
+            <div
+                class="bg-surface/95 backdrop-blur-md rounded-xl p-3 flex flex-col gap-1 border border-white/10 shadow-xl shadow-black/30 mx-auto max-w-6xl">
+                <a href="#beranda"
+                    class="mobile-link py-3 px-4 rounded-lg text-slate-300 hover:text-white hover:bg-white/5 font-medium transition-all">Beranda</a>
+                <a href="#tentang"
+                    class="mobile-link py-3 px-4 rounded-lg text-slate-300 hover:text-white hover:bg-white/5 font-medium transition-all">Profil</a>
+                <a href="#portofolio"
+                    class="mobile-link py-3 px-4 rounded-lg text-slate-300 hover:text-white hover:bg-white/5 font-medium transition-all">Proyek</a>
+                <a href="#kontak"
+                    class="mobile-link py-3 px-4 rounded-lg text-slate-300 hover:text-white hover:bg-white/5 font-medium transition-all">Kontak</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ================================================================
+         HERO SECTION
+    ================================================================ -->
+    <section id="beranda" class="relative min-h-screen flex items-center pt-28 pb-20 px-6 lg:px-8">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-14 lg:gap-16 items-center w-full">
+            <!-- LEFT: Intro Text -->
+            <div class="lg:col-span-7 space-y-6 reveal">
+                <!-- Role Badge -->
+                <div
+                    class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full text-xs font-medium text-accent bg-accent/10 border border-accent/20">
+                    <span class="w-1.5 h-1.5 rounded-full bg-accent"></span>
+                    Web Developer &amp; System Analyst
+                </div>
+
+                <!-- Headline -->
+                <h1
+                    class="text-4xl sm:text-5xl lg:text-[3.5rem] font-extrabold text-white leading-[1.12] tracking-tight">
+                    Membangun Solusi Digital
+                    yang <br class="hidden sm:inline"><span class="text-accent">Andal dan Efisien.</span>
+                </h1>
+
+                <!-- Subtitle -->
+                <p class="text-base sm:text-lg text-slate-400 max-w-xl leading-relaxed">
+                    Halo, saya <strong class="text-white font-semibold">Febrio</strong>. Lulusan Teknik Informatika
+                    yang berfokus pada pengembangan aplikasi web, perancangan arsitektur sistem, serta desain database
+                    yang terstruktur dan efisien.
+                </p>
+
+                <!-- CTA Buttons -->
+                <div class="flex flex-wrap items-center gap-4 pt-2">
+                    <a href="#portofolio" id="btn-lihat-proyek"
+                        class="inline-flex items-center gap-2.5 px-6 py-3 rounded-lg font-semibold text-sm text-white bg-accent hover:bg-accentHover transition-colors duration-200 shadow-lg shadow-accent/15">
+                        Lihat Proyek
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </a>
+                    <a href="#kontak" id="btn-hubungi"
+                        class="inline-flex items-center gap-2.5 px-6 py-3 rounded-lg font-semibold text-sm text-slate-300 border border-white/15 hover:border-white/30 hover:bg-white/[0.03] hover:text-white transition-all duration-200">
+                        Hubungi Saya
+                    </a>
+                </div>
+            </div>
+
+            <!-- RIGHT: Profile Image -->
+            <div class="lg:col-span-5 flex justify-center lg:justify-end reveal reveal-d1">
+                <div class="relative w-60 h-60 sm:w-72 sm:h-72 lg:w-80 lg:h-80">
+                    <div
+                        class="w-full h-full rounded-full overflow-hidden border border-white/15 ring-1 ring-white/5 shadow-2xl shadow-black/50 bg-surface">
+                        <img src="FotoSaya.jpeg" alt="Foto Profil Febrio" class="w-full h-full object-cover">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================================================
+         PROFIL & KEAHLIAN
+    ================================================================ -->
+    <section id="tentang" class="py-24 px-6 lg:px-8 border-t border-white/[0.04]">
+        <div class="max-w-6xl mx-auto">
+            <!-- Section Header -->
+            <div class="mb-14 reveal">
+                <p class="text-accent text-xs font-semibold tracking-widest uppercase mb-3">Tentang Saya</p>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-white tracking-tight">
+                    Profil &amp; Keahlian
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+                <!-- Left: Profile Copy -->
+                <div class="lg:col-span-5 space-y-5 reveal reveal-d1">
+                    <p class="text-slate-300 leading-relaxed">
+                        Sebagai lulusan <strong class="text-white font-semibold">Teknik Informatika</strong>, saya
+                        terbiasa menerjemahkan kebutuhan operasional menjadi aplikasi web yang rapi, mudah dipahami, dan
+                        nyaman digunakan oleh pengguna sehari-hari.
+                    </p>
+                    <p class="text-slate-400 leading-relaxed">
+                        Sebelum menulis kode, saya memulai dari pemetaan alur sistem melalui
+                        <strong class="text-slate-200 font-medium">flowchart, UML, dan perancangan ERD</strong>.
+                        Pengelolaan struktur database relasional yang tepat membantu menjaga konsistensi data sekaligus
+                        memudahkan pengembangan fitur ketika skala aplikasi bertambah.
+                    </p>
+                    <p class="text-slate-400 leading-relaxed">
+                        Dalam tahap implementasi, saya mengerjakan pembangunan aplikasi web secara
+                        <strong class="text-slate-200 font-medium">end-to-end</strong>—mulai dari antarmuka yang
+                        bersih, logika backend berbasis PHP/Laravel, hingga optimasi query database—agar sistem
+                        berjalan stabil dan mudah dirawat.
+                    </p>
+                </div>
+
+                <!-- Right: 4 Skill Cards (2x2) -->
+                <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5 reveal reveal-d2">
+                    <!-- 1. Web Development -->
+                    <div
+                        class="skill-card bg-surface rounded-xl p-6 border border-white/[0.06] hover:border-accent/30 transition-all duration-200">
+                        <div
+                            class="w-10 h-10 rounded-lg flex items-center justify-center bg-accent/10 border border-accent/15 mb-4">
+                            <i class="fa-solid fa-code text-lg text-accent"></i>
+                        </div>
+                        <h3 class="text-white font-semibold text-base mb-1.5">Web Development</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed">PHP, Laravel, HTML/CSS, JavaScript</p>
+                    </div>
+
+                    <!-- 2. Database Design -->
+                    <div
+                        class="skill-card bg-surface rounded-xl p-6 border border-white/[0.06] hover:border-accent/30 transition-all duration-200">
+                        <div
+                            class="w-10 h-10 rounded-lg flex items-center justify-center bg-sky-500/10 border border-sky-400/15 mb-4">
+                            <i class="fa-solid fa-database text-lg text-sky-400"></i>
+                        </div>
+                        <h3 class="text-white font-semibold text-base mb-1.5">Database Design</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed">MySQL, Pemodelan ERD/UML, Optimasi Query</p>
+                    </div>
+
+                    <!-- 3. System Analysis -->
+                    <div
+                        class="skill-card bg-surface rounded-xl p-6 border border-white/[0.06] hover:border-accent/30 transition-all duration-200">
+                        <div
+                            class="w-10 h-10 rounded-lg flex items-center justify-center bg-emerald-500/10 border border-emerald-400/15 mb-4">
+                            <i class="fa-solid fa-sitemap text-lg text-emerald-400"></i>
+                        </div>
+                        <h3 class="text-white font-semibold text-base mb-1.5">System Analysis</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed">Perancangan Alur Sistem, Kebutuhan Aplikasi
+                            &amp; Dokumentasi</p>
+                    </div>
+
+                    <!-- 4. Python & Algoritma -->
+                    <div
+                        class="skill-card bg-surface rounded-xl p-6 border border-white/[0.06] hover:border-accent/30 transition-all duration-200">
+                        <div
+                            class="w-10 h-10 rounded-lg flex items-center justify-center bg-amber-500/10 border border-amber-400/15 mb-4">
+                            <i class="fa-brands fa-python text-xl text-amber-400"></i>
+                        </div>
+                        <h3 class="text-white font-semibold text-base mb-1.5">Python &amp; Algoritma</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed">Struktur Data, Logika Pemrograman &amp; SPK
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================================================
+         PROJECTS SECTION
+    ================================================================ -->
+    <section id="portofolio" class="py-24 px-6 lg:px-8 bg-surface/40 border-y border-white/[0.04]">
+        <div class="max-w-6xl mx-auto">
+            <!-- Header -->
+            <div class="mb-14 reveal">
+                <p class="text-accent text-xs font-semibold tracking-widest uppercase mb-3">Portofolio</p>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-white tracking-tight">
+                    Proyek Pilihan
+                </h2>
+                <p class="text-slate-400 mt-2.5 text-sm">
+                    Geser gambar pada kartu untuk melihat pratinjau aplikasi, atau klik gambar untuk memperbesar.
+                </p>
+            </div>
+
+            <!-- PROJECT GRID (Rendered dynamically from script.js) -->
+            <div id="projectGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Kartu proyek dirender otomatis dari array `projects` di script.js -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================================================
+         CONTACT SECTION (SIMPLE SINGLE CARD)
+    ================================================================ -->
+    <section id="kontak" class="py-24 lg:py-28 px-6 lg:px-8">
+        <div class="max-w-xl mx-auto">
+            <!-- Header -->
+            <div class="text-center mb-10 reveal">
+                <p class="text-accent text-xs font-semibold tracking-widest uppercase mb-3">Kontak</p>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight mb-3">
+                    Mari Berkolaborasi.
+                </h2>
+                <p class="text-slate-400 text-sm sm:text-base leading-relaxed">
+                    Punya pertanyaan, ide proyek, atau peluang kerja sama? Kirim pesan langsung melalui formulir di
+                    bawah ini.
+                </p>
+            </div>
+
+            <!-- Single Message Card -->
+            <div
+                class="bg-surface rounded-2xl p-6 sm:p-8 border border-white/[0.07] shadow-xl shadow-black/20 reveal reveal-d1">
+                <form id="contactForm" action="https://formspree.io/f/mgakddyy" method="POST" class="space-y-5">
+                    <!-- Nama -->
+                    <div>
+                        <label for="contactName" class="block text-sm font-medium text-slate-300 mb-2">Nama</label>
+                        <input type="text" id="contactName" name="name" required autocomplete="name"
+                            placeholder="Masukkan nama Anda"
+                            class="form-input w-full px-4 py-3 rounded-lg bg-base border border-white/10 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-accent focus:ring-1 focus:ring-accent">
+                    </div>
+
+                    <!-- Email -->
+                    <div>
+                        <label for="contactEmail" class="block text-sm font-medium text-slate-300 mb-2">Email</label>
+                        <input type="email" id="contactEmail" name="email" required autocomplete="email"
+                            placeholder="nama@email.com"
+                            class="form-input w-full px-4 py-3 rounded-lg bg-base border border-white/10 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-accent focus:ring-1 focus:ring-accent">
+                    </div>
+
+                    <!-- Pesan -->
+                    <div>
+                        <label for="contactMessage" class="block text-sm font-medium text-slate-300 mb-2">Pesan</label>
+                        <textarea id="contactMessage" name="message" rows="5" required
+                            placeholder="Tulis pesan Anda di sini..."
+                            class="form-input w-full px-4 py-3 rounded-lg bg-base border border-white/10 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-accent focus:ring-1 focus:ring-accent resize-y min-h-[120px]"></textarea>
+                    </div>
+
+                    <!-- Form Status Banner -->
+                    <div id="formStatus" role="status" aria-live="polite"
+                        class="hidden rounded-lg px-4 py-3 text-sm leading-relaxed"></div>
+
+                    <!-- Submit Button -->
+                    <button type="submit" id="submitBtn"
+                        class="w-full inline-flex items-center justify-center gap-2.5 px-6 py-3 rounded-lg font-semibold text-sm text-white bg-accent hover:bg-accentHover disabled:opacity-60 disabled:cursor-not-allowed transition-colors duration-200 shadow-lg shadow-accent/15">
+                        <i id="submitIcon" class="fa-solid fa-paper-plane text-xs"></i>
+                        <span id="submitText">Kirim Pesan</span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================================================
+         FOOTER
+    ================================================================ -->
+    <footer class="border-t border-white/[0.06] py-8 px-6 lg:px-8">
+        <div class="max-w-6xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-4">
+            <p class="text-sm text-slate-500">&copy; 2026 Febrio. All rights reserved.</p>
+            <div class="flex items-center gap-5">
+                <a href="https://github.com/febrioeby" target="_blank" rel="noopener noreferrer" aria-label="GitHub"
+                    class="text-slate-500 hover:text-white transition-colors">
+                    <i class="fa-brands fa-github text-lg"></i>
+                </a>
+                <a href="https://instagram.com/febriofadlrr" target="_blank" rel="noopener noreferrer"
+                    aria-label="Instagram" class="text-slate-500 hover:text-white transition-colors">
+                    <i class="fa-brands fa-instagram text-lg"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ================================================================
+         PROJECT GALLERY MODAL
+    ================================================================ -->
+    <div id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"
+        class="fixed inset-0 bg-black/90 backdrop-blur-sm z-50 hidden flex-col items-center justify-center p-4 sm:p-6 lg:p-8 opacity-0 transition-opacity duration-300 overflow-y-auto">
+
+        <!-- Close Button -->
+        <button id="closeModal" aria-label="Tutup modal"
+            class="fixed top-4 right-4 md:top-6 md:right-6 w-10 h-10 bg-surface/90 hover:bg-white/15 border border-white/10 rounded-full flex items-center justify-center text-white transition-colors z-50">
+            <i class="fa-solid fa-xmark text-lg"></i>
+        </button>
+
+        <div class="w-full max-w-4xl flex flex-col items-center my-auto py-8">
+            <!-- Carousel Container -->
+            <div class="relative w-full flex items-center justify-center mb-5">
+                <!-- Prev Button -->
+                <button id="prevBtn" aria-label="Gambar sebelumnya"
+                    class="carousel-nav-btn absolute left-2 md:-left-14 w-10 h-10 rounded-full bg-base/80 hover:bg-surface border border-white/10 text-slate-300 hover:text-white flex items-center justify-center transition-colors z-10">
+                    <i class="fa-solid fa-chevron-left text-sm"></i>
+                </button>
+
+                <!-- Image Viewer -->
+                <div
+                    class="w-full bg-surface/80 rounded-xl border border-white/10 overflow-hidden relative flex items-center justify-center min-h-[220px] sm:min-h-[340px]">
+                    <img id="modalImage" src="" alt="Screenshot Proyek"
+                        class="carousel-img w-full rounded-xl transition-opacity duration-300">
+
+                    <!-- Loading Indicator -->
+                    <div id="imgLoader" class="absolute inset-0 flex items-center justify-center text-slate-400 hidden">
+                        <i class="fa-solid fa-circle-notch fa-spin text-2xl"></i>
+                    </div>
+                </div>
+
+                <!-- Next Button -->
+                <button id="nextBtn" aria-label="Gambar selanjutnya"
+                    class="carousel-nav-btn absolute right-2 md:-right-14 w-10 h-10 rounded-full bg-base/80 hover:bg-surface border border-white/10 text-slate-300 hover:text-white flex items-center justify-center transition-colors z-10">
+                    <i class="fa-solid fa-chevron-right text-sm"></i>
+                </button>
+            </div>
+
+            <!-- Dot Indicators -->
+            <div id="dotContainer" class="flex gap-2 mb-5 h-4 items-center"></div>
+
+            <!-- Project Details Card -->
+            <div class="w-full bg-surface rounded-xl p-6 sm:p-7 border border-white/[0.08]">
+                <div class="text-left">
+                    <h3 id="modalTitle" class="text-xl sm:text-2xl font-bold text-white mb-2.5"></h3>
+                    <p id="modalDesc" class="text-slate-400 text-sm leading-relaxed mb-6"></p>
+                </div>
+
+                <!-- Bottom Row: Tech Tags (Left) & Action Buttons (Right) -->
+                <div
+                    class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-t border-white/10 pt-5">
+                    <div id="modalTags" class="flex flex-wrap items-center gap-2">
+                        <!-- Tech tags injected by JS -->
+                    </div>
+
+                    <div class="flex flex-wrap items-center gap-2.5 sm:justify-end flex-shrink-0">
+                        <!-- Lihat Demo (solid #4F86F7, auto-hidden when demoUrl is empty) -->
+                        <a id="modalDemo" href="#" target="_blank" rel="noopener noreferrer"
+                            class="inline-flex items-center justify-center gap-2 bg-accent hover:bg-accentHover text-white text-sm font-semibold py-2.5 px-5 rounded-lg transition-colors duration-200">
+                            <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+                            <span>Lihat Demo</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Script -->
+    <script src="script.js"></script>
+</body>
+
+</html>
